@@ -1,0 +1,32 @@
+# =============================================
+# Requirements untuk Proyek Skripsi V3
+# Analisis Sentimen & Prediksi Harga Saham LQ45
+# =============================================
+
+# --- Core Data Science ---
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# --- Deep Learning (PyTorch) ---
+torch>=2.0.0
+transformers>=4.31.0
+
+# --- NLP / IndoBERT ---
+# Digunakan untuk fine-tuning model IndoBERT (indobenchmark/indobert-large-p2)
+# Catatan: Repo IndoNLU di-clone langsung di Notebook 1
+#   git clone https://github.com/IndoNLP/indonlu.git
+
+# --- Data Keuangan ---
+yfinance>=0.2.0
+
+# --- Visualisasi ---
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# --- Preprocessing Teks ---
+regex>=2023.0.0
+
+# --- Jupyter Notebook ---
+notebook>=7.0.0
+ipywidgets>=8.0.0
